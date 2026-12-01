@@ -276,5 +276,18 @@
     "actividad": "SE REALIZO PRUEBA DE SENSORES EN AREA DE TANQUES Y DISPENSARIOS, TODO CORRECTO",
     "fotos": 0,
     "pdf": "documentos/ES0477-2026-11-30-072-c460ba3250cc4ddb5f56c4ce.pdf"
+  },
+  {
+    "folio": "ES0477-2026-11-30-073",
+    "folio_completo": "ES0477-2026-11-30-073-a88aa1a104b3c5afebeb2705",
+    "hash": "a88aa1a104b3c5afebeb2705766527ddc71f078e04ca9f479843ccc68fff3ff3",
+    "hash_corto": "a88aa1a104b3c5afebeb2705",
+    "fecha": "30/11/2026 18:38:00",
+    "timestamp": "2026-12-01T00:40:40.538Z",
+    "estacion": "ES0477",
+    "folio_interno": "073",
+    "actividad": "SE REALIZO PRUEBA DE FUNCIONAMIENTO DE SENSORES EN REGISTROS DE TANQUES MAGNA, PREMIUM, POZOS DE OBSERVACION Y DISPENSARIOS. TODOS FUNCIONANDO CORRECTAMENTE",
+    "fotos": 0,
+    "pdf": "documentos/ES0477-2026-11-30-073-a88aa1a104b3c5afebeb2705.pdf"
   }
 ]
