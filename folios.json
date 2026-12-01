@@ -263,5 +263,18 @@
     "actividad": "SE LIMPIO Y REMOVIO SULFATO A TIERRAS FISICA, ASI COMO SE CHECO QUE ESTUVIERAN CONECTADAS. SE REVISO ALUMBARADO EN GENERAL EN TODAS LAS AREAS DE LA ESTACION.",
     "fotos": 0,
     "pdf": "documentos/ES0477-2026-11-27-072-0f66613d8fb24e70c5fae040.pdf"
+  },
+  {
+    "folio": "ES0477-2026-11-30-072",
+    "folio_completo": "ES0477-2026-11-30-072-c460ba3250cc4ddb5f56c4ce",
+    "hash": "c460ba3250cc4ddb5f56c4ce183c4da692ead9ddfdb412f1a3a510a807453256",
+    "hash_corto": "c460ba3250cc4ddb5f56c4ce",
+    "fecha": "30/11/2026 18:34:00",
+    "timestamp": "2026-12-01T00:34:58.242Z",
+    "estacion": "ES0477",
+    "folio_interno": "072",
+    "actividad": "SE REALIZO PRUEBA DE SENSORES EN AREA DE TANQUES Y DISPENSARIOS, TODO CORRECTO",
+    "fotos": 0,
+    "pdf": "documentos/ES0477-2026-11-30-072-c460ba3250cc4ddb5f56c4ce.pdf"
   }
 ]
